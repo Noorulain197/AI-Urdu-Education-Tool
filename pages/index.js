@@ -91,10 +91,10 @@ export default function Home() {
       </div>
 
       {/* Tip */}
-      <p className="text-xs text-gray-600 text-center mt-6">
+      {/* <p className="text-xs text-gray-600 text-center mt-6">
         💡 Tip: Add your OpenAI API key in <code>.env.local</code> as{" "}
         <code>OPENAI_API_KEY</code>.
-      </p>
+      </p> */}
     </main>
 
     {/* Footer */}
